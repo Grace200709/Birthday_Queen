@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Queen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEARTS -->
+<div class="hearts"></div>
+
+<!-- MUSIC -->
+<audio id="bgMusic" loop>
+  <source src="free_love_beat_instrumental_type_beat_latest_2023_mp3_5814.mp3" type="audio/mp3">
+</audio>
+
+<!-- OPEN -->
+<section class="screen active" id="openScreen">
+  <button class="open-btn" onclick="openSite()">Open 🎁</button>
+</section>
+
+<!-- GALLERY -->
+<section class="screen" id="galleryScreen">
+  <h1>✨ Beautiful Memories ✨</h1>
+  <div class="gallery">
+    <img src="g1.jpeg">
+    <img src="g2.jpeg">
+    <img src="g3.jpeg">
+  </div>
+  <button class="scroll-btn" onclick="goWish()">Scroll Down ⬇️</button>
+</section>
+
+<!-- WISH -->
+<section class="screen" id="wishScreen">
+  <p class="wish-text">
+    Happy Birthday 👑🎉<br><br>
+    I just want you to know you mean more than you realize.  
+    Your presence alone makes things feel better, and I’m really grateful to have you in my life.  
+    I hope today reminds you how special you are.  
+    Enjoy every moment, Queen ✨
+  </p>
+  <button class="tap-btn" onclick="goMessage()">Tap Here 💙</button>
+</section>
+
+<!-- MESSAGE -->
+<section class="screen" id="messageScreen">
+  <p class="message-text">
+    Thinking back, Queen… I really enjoy every moment I get to see you.  
+    That’s why you’ll always find me bothering you a little and acting like a baby sometimes 😄  
+    it’s just my way of being comfortable around you.  
+    I’d really like to spend more time with you, get closer, and know you better.<br><br>
+    I didn’t forget about it.
+  </p>
+  <button class="tap-btn" onclick="goVideo()">Final Surprise 🎬</button>
+</section>
+
+<!-- VIDEO -->
+<section class="screen" id="videoScreen">
+  <h2>For You ❤️</h2>
+  <video controls autoplay>
+    <source src="gemimavideo.mp4" type="video/mp4">
+  </video>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

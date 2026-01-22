@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+  overflow: hidden;
+}
+
+.screen {
+  display: none;
+  height: 100vh;
+  width: 100%;
+  text-align: center;
+  padding: 20px;
+  animation: fadeIn 1s ease;
+}
+
+.screen.active {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+button {
+  padding: 14px 28px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+.open-btn {
+  background: gold;
+  color: black;
+  animation: pulse 1.5s infinite;
+}
+
+.scroll-btn {
+  background: lightblue;
+  color: black;
+  margin-top: 30px;
+}
+
+.tap-btn {
+  background: #38bdf8;
+  color: black;
+  margin-top: 30px;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+.gallery {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.gallery img {
+  width: 120px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 15px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.wish-text, .message-text {
+  max-width: 700px;
+  font-size: 18px;
+  line-height: 1.6;
+  animation: slideUp 1s ease;
+}
+
+video {
+  width: 90%;
+  max-width: 700px;
+  border-radius: 20px;
+  margin-top: 20px;
+}
+
+/* HEARTS */
+.hearts::before {
+  content: "💖 💕 💗 💘 💓";
+  position: fixed;
+  width: 100%;
+  text-align: center;
+  top: -10px;
+  animation: hearts 10s linear infinite;
+  opacity: 0.6;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes slideUp {
+  from {transform: translateY(50px); opacity: 0;}
+  to {transform: translateY(0); opacity: 1;}
+}
+
+@keyframes pulse {
+  0% {transform: scale(1);}
+  50% {transform: scale(1.1);}
+  100% {transform: scale(1);}
+}
+
+@keyframes float {
+  0% {transform: translateY(0);}
+  50% {transform: translateY(-10px);}
+  100% {transform: translateY(0);}
+}
+
+@keyframes hearts {
+  0% {transform: translateY(0);}
+  100% {transform: translateY(100vh);}
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .wish-text, .message-text {
+    font-size: 16px;
+  }
+
+  .gallery img {
+    width: 100px;
+    height: 140px;
+  }
+}
